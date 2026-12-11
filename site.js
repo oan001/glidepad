@@ -2,7 +2,7 @@
 const CONFIG = {
   // Turn on once the app is live on Google Play (until then the button says "Coming soon").
   playStoreLive: false,
-  playStoreUrl: 'https://play.google.com/store/apps/details?id=app.glidepad.mobile',
+  playStoreUrl: 'https://play.google.com/store/apps/details?id=com.oanlabs.glidepad',
   // Your Buy Me a Coffee / Ko-fi page. Empty = the tip link is hidden.
   tipUrl: '',
   // Where the desktop helpers are downloaded from (GitHub Releases of the public repo).
