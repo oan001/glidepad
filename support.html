@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help &amp; support · Glidepad</title>
+  <meta name="description" content="Fixes for common Glidepad problems on Mac and Windows.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="">Glidepad</a>
+    <nav class="nav-links">
+      <a href="./#download">Download</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main class="wrap doc">
+    <h1>Help &amp; support</h1>
+    <p>Most problems come down to the network or a permission. Start here.</p>
+
+    <h2>Connecting</h2>
+    <details open>
+      <summary>My computer doesn't show up in the app</summary>
+      <ul>
+        <li>Make sure <b>Glidepad Helper is running</b>: look for its icon in the Mac menu bar, or in the Windows taskbar tray (click the <kbd>^</kbd> arrow near the clock).</li>
+        <li>Phone and computer must be on the <b>same Wi-Fi network</b>. Guest networks and some office networks block devices from seeing each other.</li>
+        <li>On Windows, the network must be set to <b>Private</b> (Settings → Network &amp; internet → your Wi-Fi → Private network), and the helper allowed through the firewall.</li>
+        <li>Still nothing? Tap <b>Connect with an IP address</b> in the app. The helper's menu shows the address to type.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>It says the pairing code is wrong</summary>
+      <p>Open the helper's menu and type the 4-digit code exactly as shown. If you chose <b>New pairing code</b> in the helper, every phone needs to pair again.</p>
+    </details>
+    <details>
+      <summary>It disconnects or feels laggy</summary>
+      <p>Glidepad reconnects by itself within a few seconds after Wi-Fi drops or the computer wakes from sleep. For the smoothest feel, keep the computer on a 5 GHz network or Ethernet, and avoid power-saving modes on the phone.</p>
+    </details>
+
+    <h2>Mac</h2>
+    <details>
+      <summary>"Apple could not verify Glidepad Helper is free of malware"</summary>
+      <p>The helper isn't signed with a paid Apple developer certificate yet. To open it: try to open it once, then go to <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. You only do this once per version.</p>
+    </details>
+    <details>
+      <summary>The pointer doesn't move</summary>
+      <p>Glidepad Helper needs <b>Accessibility</b> permission: System Settings → Privacy &amp; Security → Accessibility → turn on <b>Glidepad Helper</b>. After installing a new version, macOS may need you to switch it off and on again (or remove it with <kbd>−</kbd> and add it back).</p>
+    </details>
+
+    <h2>Windows</h2>
+    <details>
+      <summary>"Windows protected your PC"</summary>
+      <p>That's SmartScreen warning about a new app without a paid code-signing certificate. Click <b>More info → Run anyway</b>.</p>
+    </details>
+    <details>
+      <summary>It doesn't work in some windows (Task Manager, installers)</summary>
+      <p>Windows blocks normal apps from controlling windows that run as administrator. To control those too, right-click Glidepad Helper and choose <b>Run as administrator</b>.</p>
+    </details>
+    <details>
+      <summary>Start automatically with Windows</summary>
+      <p>It does by default. Turn it on or off with <b>Start with Windows</b> in the tray menu.</p>
+    </details>
+
+    <h2>Still stuck?</h2>
+    <p>Open an issue at <a href="https://github.com/oan001/glidepad/issues" target="_blank" rel="noopener">github.com/oan001/glidepad/issues</a> with your phone model, computer (Mac or Windows and its version) and what you tried. On Windows, the helper's <b>Open log</b> menu item shows a log that helps a lot.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Glidepad</span>
+      <nav>
+        <a href="./">Home</a>
+        <a href="support.html">Help &amp; support</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a data-tip target="_blank" rel="noopener">Support the project</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
